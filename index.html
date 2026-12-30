@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>四國自駕九日</title>
+<meta name="claude:search" content="四國家庭自駕九天的隨身行程網頁。首頁是每天一張照片卡片，點進去看時刻表、車程、票價和地圖連結；另有行前待辦、住宿、搭船、開車與觀潮船說明，以及照片來源。海藍配朱紅，適合手機瀏覽。也可稱為旅遊行程表、旅行手冊、trip itinerary。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#062632);--ink:light-dark(#10303c,#e8f3f5);--soft:light-dark(#4a6671,#a5c1ca);--sea:light-dark(#0a5670,#0a4558);--tint:light-dark(#e3f1f3,#0d3646);--line:light-dark(#c5dce1,#24505f);--red:light-dark(#c93420,#ff8a73);--link:light-dark(#0a5670,#8fd6e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,.d{font-family:"Noto Serif TC","PMingLiU",serif;font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,52px)}h2{font-size:28px}h3{font-size:18px;margin:0;line-height:1.4}p{margin:0}
+a{color:var(--link)}a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.w{max-width:1000px;margin-inline:auto;padding-inline:16px}
+.hero{position:relative;color:#fff;background:#0a5670;min-height:min(48vh,440px);display:flex;align-items:end}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#04283400 25%,#042834e6)}
+.hero .w{position:relative;z-index:1;width:100%;padding-block:28px}.hero p{margin-top:8px}
+nav{background:var(--sea);color:#fff}nav .w{display:flex;overflow-x:auto;gap:4px;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;padding:11px 12px;min-height:44px;font-weight:500}nav a:hover{text-decoration:underline}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-block:20px 36px}
+.card{position:relative;display:flex;align-items:end;min-height:176px;border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;background:#0a5670}
+.card.big{grid-column:1/-1;min-height:250px}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(#04283400 15%,#042834f0 88%)}
+.card div{position:relative;z-index:1;padding:14px;line-height:1.4}.card .d{font-size:24px}.card b{display:block;font-weight:500}.card small{font-size:13px}
+.tag{position:absolute;top:10px;right:10px;z-index:2;background:#b92c1a;color:#fff;font-size:13px;padding:2px 10px;border-radius:99px}
+.band{background:var(--tint);padding-block:32px}.band h2,.plain h2{margin-bottom:14px}.plain{padding-block:32px}
+.todo{list-style:none;margin:0;padding:0}.todo li{display:grid;grid-template-columns:5.2em 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.todo i{font-style:normal;color:var(--red);font-weight:700}.todo span,.n{color:var(--soft);font-size:15px}
+.bars a{display:grid;grid-template-columns:5.6em 1fr 4.2em;gap:10px;align-items:center;min-height:36px;color:inherit;text-decoration:none}
+.bars s{display:block;height:14px;background:var(--sea);border-radius:3px}.bars .hot{background:#c93420}.bars em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.top{position:sticky;top:0;z-index:5;background:var(--sea);color:#fff}.top .w{display:flex;justify-content:space-between;align-items:center}
+.top a{color:#fff;text-decoration:none;padding:10px 6px;min-height:44px}
+.rows{list-style:none;margin:0;padding:20px 0}
+.rows li{display:grid;grid-template-columns:6.4rem 1fr;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.rows li:first-child{border:0}.rows time{font-weight:700;font-variant-numeric:tabular-nums;color:var(--link)}
+.rows .car{padding-block:6px;color:var(--soft);font-size:15px}.rows .car h3{font:inherit}
+.rows .key h3{color:var(--red)}
+.box{background:var(--tint);border-radius:14px;padding:16px;margin-bottom:12px}.box h3{color:var(--red)}
+.pics{display:flex;overflow-x:auto;gap:10px;scroll-snap-type:x mandatory;padding-block:4px 20px}
+figure{margin:0;flex:0 0 min(74%,330px);scroll-snap-align:start}figure img{width:100%;height:210px;object-fit:cover;border-radius:12px;display:block}figcaption{font-size:14px;color:var(--soft);padding-top:4px}
+dl{margin:0}dl div{padding:12px 0;border-top:1px solid var(--line)}dt{font-weight:700}dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:12px;padding-block:20px 40px}.pn a{padding:10px 0;min-height:44px}
+footer{background:var(--sea);color:#fff;font-size:14px;padding-block:24px}footer a{color:#fff}
+[hidden]{display:none!important}
+@media(min-width:760px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.card.big{grid-column:span 2;grid-row:span 2}.card{min-height:200px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}}
+</style></head><body>
+<main id="home">
+<header class="hero"><img src="img/onaruto.jpg" alt="橫跨鳴門海峽的大鳴門橋"><div class="w"><h1>四國自駕九日</h1><p>2027/7/31（六）– 8/8（日），2 大 2 小<br>關西機場進出，搭船到神戶取車，繞四國一圈</p></div></header>
+<nav aria-label="頁面"><div class="w"><a href="#todo">行前待辦</a><a href="#hotels">住宿</a><a href="#ferry">搭船</a><a href="#whirl">觀潮船</a><a href="#drive">開車</a></div></nav>
+<div class="w cards" id="cards"></div>
+<section class="band"><div class="w"><h2>第 3 天和第 8 天開最久</h2><div class="bars" id="bars"></div><p class="n">八天合計約 21 小時，為不塞車的估算，每段建議多抓 20%。</p></div></section>
+<section class="plain"><div class="w"><h2>班機</h2><div class="two"><p><b>去程 7/31（六）台灣虎航</b><br>桃園 T1 06:40 → 關西 T1 10:25</p><p><b>回程 8/8（日）亞洲航空</b><br>關西 T1 20:55 → 桃園 T1 23:15</p></div><p class="n">都是當地時間。兩家都是廉價航空，託運行李要先在官網加購。</p></div></section>
+</main>
+<main id="view" hidden></main>
+<footer><div class="w"><p>內容整理自四國自由行行程 v31（2026/12/30）。時刻與票價多為 2026 年查詢，出發前請再看官網；車程標「約」的都是估計。</p><p><a href="#credits">照片來源與授權</a>。鰹魚為示意菜色，阿波舞為街頭祭典照。</p></div></footer>
+<script>{
+// 每一列：[時間, 標題, 說明, 地圖關鍵字, 樣式]；樣式 car＝移動、key＝重點
+const c=(t,n)=>['',t,n||'','','car'];
+const days=[
+{d:'7/31',w:'六',t:'關空搭船到神戶取車，過明石海峽大橋',s:'關空 → 神戶 → 淡路島',img:'akashi',h:105,bed:'淡路島福良',rows:[
+['04:40','桃園機場 T1 報到'],['06:40','台灣虎航起飛'],['10:25','抵達關西機場 T1','入境、領行李約 1 小時'],
+['11:30','在 T1 吃午餐','順便到一樓 Bay Shuttle 櫃檯報到'],['13:00','一樓 12 號站牌搭接駁車到碼頭','13:00、13:05 兩班，免費'],
+['13:15–13:46','高速船 Bay Shuttle 到神戶機場','全程坐著、繫安全帶','','key'],['14:05–14:25','Port Liner 到三宮站','18 分'],
+['14:35–15:15','三宮取車','領 ETC 卡、裝兩張兒童座椅、設定導航'],c('三宮 → 淡路SA，約 40 分'),
+['15:55–16:35','淡路SA（下り）','大觀覽車看整座明石海峽大橋，一圈約 15 分','淡路SA 下り 大観覧車'],c('淡路SA → 慶野松原，約 45 分'),
+['17:20–18:15','慶野松原','2.5 公里白沙與黑松林，傍晚踩浪','慶野松原'],c('慶野松原 → 福良，20 分'),
+['18:35','入住，福良港散步吃晚餐','淡路牛、鱧魚、洋蔥','フェアフィールド・バイ・マリオット 兵庫淡路島福良']],
+tips:[['趕不上 13:15 的船','改搭 14:45（T1 14:30 接駁車），慶野松原放棄，約 18:00–18:15 到福良。開船 1 小時前可免費改班次。'],['颱風停航','沒有代替巴士。改從 T1 一樓 6 號站牌搭利木津巴士到神戶三宮，約 65 分。']],
+pics:[['akashi','明石海峽大橋'],['keino','慶野松原']]},
+{d:'8/1',w:'日',t:'鳴門搭小型船看漩渦，晚上看阿波舞',s:'淡路島 → 鳴門 → 德島',img:'whirl',h:115,bed:'德島站前',rows:[
+['08:15–09:30','早餐、退房','容易暈船的人 10:15 左右吃藥'],c('福良 → 龜浦觀光港，約 25 分'),
+['09:55–10:35','到龜浦觀光港買船票','停車免費；最晚 10:35 前買好','亀浦観光港 鳴門観光汽船'],
+['10:45–11:10','小型觀潮船 アクアエディ','水面下 1 m 看漩渦。大人 ¥2,500、小學生 ¥1,200。水流最強約 10:50','','key'],c('龜浦觀光港 → 鳴門公園，約 5 分，再走 8 分'),
+['11:30–12:20','渦の道與千疊敷展望台','離海面 45 m 的玻璃地板。大人 ¥510、小學生 ¥260','渦の道'],['12:30–13:30','午餐','鳴門鯛、金時地瓜霜淇淋'],c('鳴門公園 → くるくるなると，約 20 分'),
+['13:50–14:35','道の駅 くるくるなると','伴手禮、點心，有冷氣','道の駅 くるくるなると'],c('往靈山寺，約 20 分'),
+['14:55–15:30','靈山寺','四國遍路第一番，免費','霊山寺 鳴門市'],c('往大麻比古神社，約 5 分'),['15:35–16:00','大麻比古神社','樹齡千年以上的大楠','大麻比古神社'],c('往德島市，約 40 分，傍晚易塞'),
+['16:40','入住休息','','東横INN徳島駅前'],['17:20–17:50','葫蘆島周遊船','大人 ¥300、小孩 ¥150，不用預約','ひょうたん島クルーズ'],['18:00–19:00','晚餐','德島拉麵：麵王、東大','徳島ラーメン 徳島駅前'],
+['19:10–19:50','眉山纜車看夕陽夜景','往返大人 ¥1,500、小學生 ¥800','眉山ロープウェイ'],['20:00–20:50','阿波舞夜間公演','最後開放觀眾一起跳','阿波おどり会館','key']],
+tips:[['下雨或太熱','午餐後改去大塚國際美術館（13:45–16:30），周遊船改搭 17:40 之後的班次。'],['纜車排隊太久','以 20:00 的公演優先，眉山放掉。']],
+pics:[['whirl','鳴門漩渦'],['onaruto','大鳴門橋'],['ryozenji','靈山寺'],['bizan','從新町川看眉山'],['awaodori','阿波舞（街頭祭典）']]},
+{d:'8/2',w:'一',t:'大步危坐船、過藤蔓橋、進鐘乳洞',s:'德島 → 祖谷 → 香南',img:'kazurabashi',h:250,bed:'香南溫泉飯店',rows:[
+['07:00–07:40','早餐、退房','先加滿油，祖谷幾乎沒有加油站'],c('德島 → 大步危，1 小時 40 分'),
+['10:00–10:40','大步危峽遊覽船','約 30 分。大人 ¥1,500、小學生 ¥750','大歩危峡観光遊覧船'],['10:50–11:40','午餐','祖谷蕎麥麵、味噌烤串'],['11:40–12:00','妖怪屋敷','道の駅 2 樓，約 ¥500–600','妖怪屋敷 道の駅大歩危'],c('大步危 → 藤蔓橋，30 分，走県道45号'),
+['12:30–13:50','祖谷藤蔓橋與琵琶瀑布','大人 ¥550、小學生 ¥350，單向通行','祖谷のかずら橋','key'],c('祖谷 → 道の駅 大杉，約 1 小時'),
+['14:50–15:05','杉の大杉','相傳樹齡 3,000 年','杉の大杉'],c('往龍河洞，約 50 分'),['15:55–16:35','龍河洞','步行約 30 分，最後入洞 17:00。地面濕滑','龍河洞','key'],c('往飯店，15 分'),
+['17:00','入住，飯店吃晚餐、泡溫泉','','高知黒潮ホテル']],
+tips:[['祖谷的窄路','不要走県道32号；天黑後和下雨時更不要走。13:50 前離開祖谷。'],['手機訊號','溪谷裡時斷時續，在大步危就先把龍河洞設進導航。']],
+pics:[['oboke','大步危峽'],['kazurabashi','祖谷藤蔓橋（秋天）'],['ryugado','龍河洞']]},
+{d:'8/3',w:'二',t:'動物園、桂濱沙灘和海邊水族館',s:'香南 → 桂濱 → 高知',img:'katsurahama',h:70,bed:'高知市區',rows:[
+['07:30–08:30','早餐、退房'],c('飯店 → 動物園，5 分'),['09:30–12:00','のいち動物公園','大人 ¥470，18 歲以下免費','高知県立のいち動物公園','key'],c('往桂濱，約 35 分'),
+['12:40–13:30','桂濱公園午餐','鰹魚丼'],['13:30–14:10','桂濱與坂本龍馬像','停車 ¥400。禁止游泳，外海流很強','桂浜'],['14:15–16:00','桂濱水族館','餵海豚、摸魟魚。大人 ¥1,600、小學生 ¥600；17:00 關','桂浜水族館','key'],
+['可選','坂本龍馬紀念館','16:00–16:40','高知県立坂本龍馬記念館'],c('往高知市區，30 分'),['17:15','入住','','東横INN高知'],['18:00–19:30','晚餐：土佐料理','土佐料理 司、葉牡丹','土佐料理 司 高知本店'],['19:30–20:30','播磨屋橋、帶屋町、高知城夜景','','はりまや橋']],
+tips:[['弘人市場留到明天','隔天 11:15 去吃早午餐，今晚不用擠。']],
+pics:[['noichi','のいち動物公園正門'],['ryoma','坂本龍馬像'],['katsurahama','桂濱龍王岬'],['katsurahama_aq','桂濱水族館']]},
+{d:'8/4',w:'三',t:'高知城、礦坑小火車、道後溫泉',s:'高知 → 新居濱 → 松山',img:'dogo',h:180,bed:'松山大街道',rows:[
+['08:00–08:50','早餐、退房','車先留在飯店'],['09:00–11:00','高知城','大人 ¥500，未滿 18 歲免費','高知城','key'],['11:15–12:10','弘人市場早午餐','明神丸稻草燒鰹魚，點鹽味','ひろめ市場'],c('高知 → 新宮IC，約 1 小時'),
+['13:15–13:35','道の駅 霧の森','買霧の森大福','道の駅 霧の森'],c('往マイントピア別子，約 50 分'),['14:25–15:55','マイントピア別子','坐小火車進礦坑。大人 ¥1,500、3 歲以上 ¥900','マイントピア別子 端出場','key'],c('往松山，約 1 小時'),
+['17:00','入住','','ドーミーイン松山'],['17:30–19:00','搭路面電車去道後吃晚餐','鯛魚飯、道後麥酒館','道後商店街'],['19:00–20:30','道後溫泉本館','神の湯階下 大人 ¥700、小孩 ¥350。毛巾和沐浴用品自備','道後温泉本館','key'],['20:30','搭路面電車回飯店','免費宵夜拉麵 21:30 起']],
+tips:[['道後太擠','改成隔天清晨再去，本館 6:00 開。'],['礦坑營業時間','各資料不一，8 月時間出發前要確認。']],
+pics:[['kochijo','高知城'],['katsuo','鰹魚半敲燒（示意）'],['minetopia','礦山觀光小火車'],['dogo','道後溫泉本館']]},
+{d:'8/5',w:'四',t:'松山城、看白熊，傍晚到海邊車站等夕陽',s:'松山 → 砥部 → 下灘',img:'matsuyamajo',h:135,bed:'松山大街道（續住）',rows:[
+['08:00–08:50','早餐'],['09:00–11:20','松山城','纜車往返大人 ¥520、小學生 ¥260；天守大人 ¥520、小學生 ¥160','松山城 ロープウェイ','key'],['11:30–12:40','大街道午餐','五色細麵、鯛魚飯'],c('往砥部動物園，約 30 分'),
+['13:15–16:30','砥部動物園','白熊ピース。大人 ¥600、小學生 ¥100','愛媛県立とべ動物園','key'],c('往道の駅 ふたみ，約 40–45 分'),['17:30–18:30','道の駅 ふたみ提早晚餐','餐廳若已打烊，買便當帶去車站','道の駅 ふたみ'],c('往下灘駅，約 10 分'),
+['18:30–19:20','下灘駅看夕陽','日落約 19:05，車位很少','下灘駅','key'],c('回松山，約 50 分'),['20:15','回飯店泡溫泉、早睡']],
+tips:[['陰天或小孩累了','看完動物園直接回松山，明天還要爬 785 階。']],pics:[['matsuyamajo','松山城']]},
+{d:'8/6',w:'五',t:'爬金刀比羅宮 785 階，傍晚逛四國水族館',s:'松山 → 琴平 → 宇多津',img:'shikoku_aq',h:155,bed:'宇多津，水族館旁',rows:[
+['07:00–07:50','早餐、退房'],c('松山 → 琴平，2 小時 10 分','出發 35 分後可在石鎚山SA 休息'),['10:10–12:20','金刀比羅宮','785 階，往返約 1.5 小時。帶水、戴帽子、穿好走的鞋','金刀比羅宮','key'],['12:30–13:40','琴平參道午餐','讚岐烏龍麵；中野烏龍麵學校可體驗打麵，要預約','こんぴらうどん 参道店'],
+['可選','善通寺','13:55–14:45，有 100 m 全黑的地下通道，¥500','総本山善通寺'],c('往宇多津，25 分'),['14:15–15:30','到飯店放行李、休息','','宇多津グランドホテル'],['15:45–19:00','四國水族館','大人 ¥2,600、小學生 ¥1,400。若沒有夜間營業，18:00 關，改 15:30 入館','四国水族館','key'],
+['19:05','うたづ臨海公園看日落','對面就是瀨戶大橋','うたづ臨海公園'],['19:20–20:30','晚餐：骨付鳥 一鶴','丸龜本店，開車約 10 分','骨付鳥 一鶴 丸亀本店']],
+tips:[['不用勉強爬完','365 階的大門、628 階的旭社都是好的折返點。']],pics:[['konpira','金刀比羅宮'],['shikoku_aq','四國水族館大水槽']]},
+{d:'8/7',w:'六',t:'過瀨戶大橋看日本刀，神戶還車看夜景',s:'宇多津 → 備前長船 → 神戶',img:'maya',h:245,bed:'神戶三宮',rows:[
+['07:30–08:10','早餐、退房'],c('往与島PA，約 20 分'),['08:30–09:00','与島PA','唯一能在瀨戶大橋上停車看橋的地方','与島PA'],c('往刀劍博物館，約 1 小時 10 分'),['10:10–11:30','備前長船刀劍博物館','大人 ¥500，中學生以下免費','備前長船刀剣博物館','key'],c('往龍野西SA，約 45 分'),
+['12:15–13:00','龍野西SA（上り）午餐','','龍野西SA 上り'],c('往須磨浦，約 1 小時 5 分','中途可停三木SA'),['14:05–15:25','須磨浦山上遊園','纜車、カーレーター加展望閣套票，大人 ¥1,500、小孩 ¥1,000','須磨浦山上遊園','key'],c('往三宮，約 35 分'),
+['16:00','飯店放行李','','ホテルモンテエルマーナ神戸アマリー'],['16:30–17:00','加滿油，三宮還車','最晚 17:30','','key'],['17:00–17:45','三宮晚餐','選出餐快的店'],['17:45','搭計程車到摩耶ケーブル駅','約 20–25 分','摩耶ケーブル駅'],
+['18:15–20:20','摩耶山掬星台夜景','兩段纜車往返大人 ¥1,560、小孩 ¥780。日落約 18:55','掬星台','key'],['20:20','搭纜車下山','末班空中纜車 20:50，不要拖到最後'],['20:45','搭計程車回三宮','在山上先用 App 叫好車']],
+tips:[['時間不夠先砍須磨浦','15:00 還沒到就整站放掉，保住 17:30 前還車。']],pics:[['setoohashi','瀨戶大橋'],['touken','備前長船刀劍博物館'],['sumaura','須磨浦山上遊園'],['maya','摩耶山夜景']]},
+{d:'8/8',w:'日',t:'神社、異人館、中華街，搭船去機場',s:'神戶 → 關空',img:'kitano',h:0,bed:'',rows:[
+['08:00–08:50','早餐、退房，行李寄飯店'],['09:00–09:20','生田神社','三宮站走約 10 分','生田神社'],c('走路上坡約 15 分'),['09:35–09:55','北野天滿神社','','北野天満神社 神戸'],['09:55–10:35','北野異人館','風見鶏の館 大人 ¥500，高中生以下免費','風見鶏の館','key'],
+['可選','布引纜車與香草園','10:50–12:50。大人 ¥2,500、小學生 ¥1,250；有體力再去','神戸布引ハーブ園'],c('搭計程車到南京町，約 10–15 分'),['11:00–12:30','南京町午餐','豬肉包、小籠包','南京町 長安門'],['12:45–15:30','走回三宮逛街','15:15 前回飯店拿行李'],
+['15:30','從飯店出發','硬底線。Port Liner 18 分到神戶機場站','','key'],['16:15–16:55','到碼頭報到','最晚 16:40','神戸空港 海上アクセスターミナル'],['17:00–17:31','高速船 Bay Shuttle 到關空','約 17:40 到 T1 四樓','','key'],['17:45–19:45','亞洲航空報到、出境'],['20:55','起飛','23:15 到桃園 T1']],
+tips:[['沒搭到 17:00 的船','下一班 18:00，約 18:40 到 T1，會變趕。'],['颱風停航','前一天 14:00 左右看官網。停航就從三宮搭利木津巴士，15:00 前上車。']],
+pics:[['ikuta','生田神社'],['kitanotenman','北野天滿神社'],['kitano','北野異人館'],['nankinmachi','南京町長安門'],['herb','布引香草園']]}];
+// 照片：檔名 → [作者, 授權, 授權網址, 原圖頁]
+const cr={"akashi": ["clear_and_sunny", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E7%9F%B3%E6%B5%B7%E5%B3%A1%E5%A4%A7%E6%A9%8B_-_panoramio_(1)_(cropped).jpg"],
+"awaodori": ["Stemu2000 www.stefansblog.com", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:Awa_Odori_Tokushima_Aug2009.jpg"],
+"bizan": ["新幹線", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Mount_Bizan_from_Shimmachi_River_20200607.jpg"],
+"dogo": ["Japanexperterna.se", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Dogo_onsen_honkan_long_exposure.jpg"],
+"katsuo": ["ノボホショコロトソ", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Katsuo_no_tataki_in_Kochi_02.jpg"],
+"katsurahama": ["ブルーノ・プラス", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Katsurahama_ryugu_bridge.jpg"],
+"katsurahama_aq": ["Mugu-shisai", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Katsurahama_Aquarium_01.jpg"],
+"kazurabashi": ["Kimon Berlin", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Iya_vine_bridge-1.jpg"],
+"keino": ["Pinqui", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Keino_matsubara_01.jpg"],
+"kitano": ["663highland", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5", "https://commons.wikimedia.org/wiki/File:Kobe_kitano_thomas_house07_2816.jpg"],
+"kochijo": ["AlphaBetaGamma", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Kochi_Castle_2025.jpg"],
+"konpira": ["Toto-tarou", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/", "https://commons.wikimedia.org/wiki/File:Kotohira-gu01s.jpg"],
+"matsuyamajo": ["Jyo81 (ja: User)", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:Matsuyama_castle(Iyo)6.JPG"],
+"maya": ["663highland", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5", "https://commons.wikimedia.org/wiki/File:View_of_Kikuseidai_from_Mount_Maya_Kobe.jpg"],
+"minetopia": ["ブルーノ", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Renewalbesshi1.jpg"],
+"nankinmachi": ["663highland", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5", "https://commons.wikimedia.org/wiki/File:Kobe_nankinmachi01s3200.jpg"],
+"noichi": ["Shoichi Masuhara さん", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Noichi_zoo.jpg"],
+"onaruto": ["663highland", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5", "https://commons.wikimedia.org/wiki/File:Big_Naruto_Bridge04n3872.jpg"],
+"ryoma": ["ノボホショコロトソ", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Statue_of_Sakamoto_Ryoma_in_Katsurahama_02.jpg"],
+"ryugado": ["京浜にけ", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Kami_Kochi_Ryugado_Inside_1.JPG"],
+"setoohashi": ["Hideyuki KAMON from Takarazuka / 宝塚市, Hyogo / 兵庫県, Japan / 日本", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Seto-Ohashi_Bridge.jpg"],
+"shikoku_aq": ["Totti", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Shikoku_Aquarium_Watatsumi.jpg"],
+"sumaura": ["663highland", "CC BY 2.5", "https://creativecommons.org/licenses/by/2.5", "https://commons.wikimedia.org/wiki/File:Sumaura_sanjo_amusement_park03_1920.jpg"],
+"whirl": ["Hellbuny", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Naruto_Whirlpools_taken_4-21-2008.jpg"],
+"ryozenji": ["Reggaeman", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Jikuwasan_Ryozenji_01.JPG"],
+"oboke": ["京浜にけ", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Tokushima_Miyoshi_Oboke_Gorge_Of_Yoshino_River_2.JPG"],
+"touken": ["Ebiebi2", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/", "https://commons.wikimedia.org/wiki/File:Bizen_Osafune_Japanese_sword_Museum_1.jpg"],
+"ikuta": ["Saigen Jiro", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/", "https://commons.wikimedia.org/wiki/File:Ikuta-jinja,_haiden-1.jpg"],
+"kitanotenman": ["ノボホショコロトソ", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Haiden_of_Kitano_Tenman_Shrine_in_Kitano-cho,_Kobe_01.jpg"],
+"herb": ["Scott Mattoon", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Nunobiki_Herb_Garden,_Kobe_-_Dec_28,_2022.jpg"]};
+const L=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const map=(q,t='地圖')=>L('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q),t);
+const by=p=>`${L(cr[p][3],cr[p][0].replace(/</g,'&lt;'))}，${L(cr[p][2],cr[p][1])}`;
+const hm=m=>m?`${Math.floor(m/60)}h${String(m%60).padStart(2,'0')}m`:'不開車';
+const dl=a=>'<dl>'+a.map(([t,d])=>`<div><dt>${t}</dt><dd>${d}</dd></div>`).join('')+'</dl>';
+const pages={
+todo:['行前待辦','目前都標成未訂，訂好後再更新。',`<ul class="todo">${[
+['未訂','機票','虎航去、亞航回，另購託運行李。'+L('https://www.tigerairtw.com/','虎航')+'、'+L('https://www.airasia.com/','亞航')],
+['未訂','小型觀潮船 8/1 10:45','機票確定後申請，網路 7/28 截止，收到確認信才算訂到。'+L('https://www.uzusio.com/yoyaku/?targetDate=2027-08-1#form','預約')],
+['待確認','8/7 神戶飯店','アマリー或ダイワロイネット，週六最先滿'],['未訂','其他 6 間住宿','出發前 6–9 個月'],
+['未訂','租車，三宮取還 8 天','2027/1–4 月。加購 2 張增高座椅和 ETC 卡。'+L('https://rent.toyota.co.jp/eng/','Toyota')+'、'+L('https://www.trip.com/carhire/','Trip.com')],
+['未訂','Bay Shuttle 來回','2027/6 月。去 7/31 13:15、回 8/8 17:00。'+L('https://www.kobe-access.jp/','官網')],
+['未辦','駕照日文譯本','每位駕駛都要，出發前 1 個月辦好'],['備案','福良觀潮船','推算 6/17 開放；小型船沒訂到才訂，7/24 以前免費取消。'+L('https://uzu-shio.net/guideline','規定')]
+].map(([i,t,n])=>`<li><i>${i}</i><div><b>${t}</b><br><span>${n}</span></div></li>`).join('')}</ul>`],
+hotels:['住宿','八個晚上住七間，只有松山連住兩晚。',dl([
+['7/31 淡路島',map('フェアフィールド・バイ・マリオット 兵庫淡路島福良','フェアフィールド・バイ・マリオット・兵庫淡路島福良')],['8/1 德島',map('東横INN徳島駅前','東橫INN德島駅前')],['8/2 香南',map('高知黒潮ホテル','高知黒潮ホテル')+'，天然溫泉'],['8/3 高知',map('東横INN高知','東橫INN高知')],['8/4–8/5 松山',map('ドーミーイン松山','ドーミーイン松山')+'，天然溫泉，兩晚'],['8/6 宇多津',map('宇多津グランドホテル','宇多津グランドホテル')+'，走路約 10 分到水族館'],['8/7 神戶（待確認）',map('ホテルモンテエルマーナ神戸アマリー','ホテルモンテエルマーナ神戸アマリー')+' 或 '+map('ダイワロイネットホテル神戸三宮PREMIER','ダイワロイネットホテル神戸三宮PREMIER')]])],
+ferry:['搭船 Bay Shuttle','關西機場與神戶機場之間的高速船，31 分。',dl([
+['去程 7/31 13:15','T1 一樓 12 號站牌搭 13:00 或 13:05 的接駁車。沒趕上改 14:45。'],['回程 8/8 17:00','16:40 前到神戶機場旁的碼頭。沒搭到還有 18:00。'],
+['票價','來回大人 ¥3,060、小孩 ¥1,530，全家 ¥9,180'],['改票與退票','開船 1 小時前可免費改；退票每張 ¥220。之後不能退。'],['行李','每件三邊合計 2 m、30 kg 以內'],['停航','通常前一天 14:00 左右決定。強風有代替巴士，颱風沒有。船公司電話 078-304-0033（9:00–17:45）'],
+['官網',L('https://www.kobe-access.jp/time','時刻表')+'、'+L('https://www.kobe-access.jp/ship/flow','預約與登船')+'、'+L('https://www.kobe-access.jp/ship/alternate','停航代替巴士')]])],
+whirl:['觀潮船','8/1 上午水流最強約 10:50，好看的範圍約 09:20–12:20。',dl([
+['首選：小型船 アクアエディ 10:45','一定要預約，46 席，約 25 分，能從水面下看。全家 ¥7,400。'],['同碼頭：大型船 わんだーなると','不用預約，約 30 分。全家 ¥6,000，上二樓 ¥8,000。趕不上小型船就搭 11:00 或 11:40。'],['備案：福良 うずしおクルーズ 09:30','約 60 分，全家 ¥9,000。沒收到小型船確認信才用。'],
+['福良取消費','7/24 以前免費；7/25 每筆 ¥200；7/26–30 收 10%；7/31 起開船前 30%'],['小型船取消費','官網沒寫，申請時先問。電話 088-687-0101（8:30–17:00）'],['暈船','開船前 30 分吃藥，不舒服就上甲板看遠方'],
+['官網',L('https://www.uzusio.com/yoyaku/?targetDate=2027-08-1#form','小型船預約')+'、'+L('https://www.uzusio.com/siomi/?ym=2027-08','潮見表')+'、'+L('https://www.uzu-shio.com/fee','福良票價')]])],
+drive:['開車注意','靠左行駛，方向燈在右手邊。',dl([
+['要帶的證件','台灣駕照正本、日文譯本、護照。每位駕駛都要，並在取車時登記。'],['ETC 收費站','減到 20 km/h 以下。柵欄沒開就停住、開雙黃燈等指示，不要倒車或下車。'],['止まれ','紅色倒三角要完全停住再走'],['紅燈','不能左轉，除非有綠色箭頭燈'],['行人','沒有紅綠燈的斑馬線，有人要過就必須停'],['加油','「レギュラー、満タン」。祖谷加油站少，8/2 離開德島前先加滿。'],
+['還車 8/7','在三宮加滿油、留收據，最晚 17:30。會晚到一定先打電話。'],['出事時','人先退到安全處，警察 110、救護 119，高速公路或國道故障 #9910。小擦撞也要報警，否則保險不賠。'],['中文協助','訪日旅客熱線 050-3816-2787，24 小時']])]};
+const seen={};days.forEach(x=>x.pics.forEach(([p,t])=>seen[p]=t));
+pages.credits=['照片來源','都來自 Wikimedia Commons，已縮小尺寸，顯示時會裁切。',dl(Object.keys(cr).map(p=>[seen[p]||p,by(p)]))];
+const $=i=>document.getElementById(i),now=new Date(),today=now.getFullYear()==2027?`${now.getMonth()+1}/${now.getDate()}`:'';
+$('cards').innerHTML=days.map((x,i)=>`<a class="card${i==0?' big':''}" href="#day-${i+1}"><img src="img/${x.img}.jpg" alt="">${x.d==today?'<span class="tag">今天</span>':''}<div><span class="d">${x.d}（${x.w}）</span><b>${x.s}</b><small>${x.t}</small></div></a>`).join('');
+$('bars').innerHTML=days.map((x,i)=>`<a href="#day-${i+1}"><span>${x.d}（${x.w}）</span><span><s class="${x.h>240?'hot':''}" style="width:${x.h/2.5}%"></s></span><em>${hm(x.h)}</em></a>`).join('');
+const top=t=>`<div class="top"><div class="w"><a href="#home">← 行程首頁</a><span>${t}</span></div></div>`;
+function show(){
+ const k=location.hash.slice(1),m=k.match(/^day-([1-9])$/),v=$('view');let h='';
+ if(m){const i=+m[1]-1,x=days[i];
+  h=top(`第 ${i+1} 天`)+`<header class="hero"><img src="img/${x.img}.jpg" alt=""><div class="w"><h1>${x.d}（${x.w}）</h1><p>${x.t}</p></div></header><div class="w"><ul class="rows">${x.rows.map(([t,a,n,q,s])=>`<li class="${s||''}"><time>${s=='car'?'':t}</time><div><h3>${s=='car'?'移動：':''}${a}</h3>${n||q?`<p class="n">${n||''} ${q?map(q):''}</p>`:''}</div></li>`).join('')}</ul>${x.tips.map(([a,b])=>`<div class="box"><h3>${a}</h3><p>${b}</p></div>`).join('')}<p class="n">開車合計：${hm(x.h)}${x.bed?`。今晚住：<a href="#hotels">${x.bed}</a>`:''}</p><div class="pics" tabindex="0" aria-label="照片">${x.pics.map(([p,t])=>`<figure><img src="img/${p}.jpg" alt="${t}" loading="lazy"><figcaption>${t}<br>照片：${by(p)}</figcaption></figure>`).join('')}</div><div class="pn">${i?`<a href="#day-${i}">← ${days[i-1].d}</a>`:'<span></span>'}${i<8?`<a href="#day-${i+2}">${days[i+1].d} →</a>`:''}</div></div>`;
+ }else if(Object.hasOwn(pages,k)){const p=pages[k];h=top(p[0])+`<section class="plain"><div class="w"><h2>${p[0]}</h2><p style="margin-bottom:16px">${p[1]}</p>${p[2]}</div></section>`}
+ v.innerHTML=h;v.hidden=!h;$('home').hidden=!!h;scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+}</script></body></html>
